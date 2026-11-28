@@ -1,0 +1,12 @@
+{
+  "name": "claimline-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "node deploy.mjs",
+    "probe": "node probe-clock.mjs",
+    "e2e": "node run-e2e.mjs"
+  },
+  "dependencies": { "genlayer-js": "2.0.0-rc.1" }
+}
